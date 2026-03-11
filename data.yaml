@@ -1,0 +1,5 @@
+train: block_datasets/images/train
+val: block_datasets/images/val
+
+nc: 3
+names: ['block-b', 'block-r', 'block-y']
